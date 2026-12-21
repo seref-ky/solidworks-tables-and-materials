@@ -1,0 +1,7 @@
+configuration,part_number,description,D1@Sketch1,D2@Sketch1,D3@Sketch1,D1@Sketch2,D1@Boss-Extrude1,$STATE@Cut-Extrude1,material,revision,notes
+DN50,FL-050,Plate flange DN50 (illustrative),165,125,61.5,18,18,S,S235JR,A,Illustrative envelope; verify against EN 1092-1
+DN65,FL-065,Plate flange DN65 (illustrative),185,145,77,18,18,S,S235JR,A,
+DN80,FL-080,Plate flange DN80 (illustrative),200,160,90,18,20,SUPPRESSED,S235JR,A,
+DN100,FL-100,Plate flange DN100 (illustrative),220,180,115.5,18,20,U,S235JR,A,Relief groove active
+DN125,FL-125,Plate flange DN125 (illustrative),250,210,141,18,22,U,S355JR,A,
+DN150,FL-150,Plate flange DN150 (illustrative),285,240,169.5,22,22,UNSUPPRESSED,S355JR,A,Relief groove active

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mstns:materials xmlns:mstns="http://www.solidworks.com/sldmaterials" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2008.03">
+  <classification name="Steel">
+    <material name="S235JR (1.0038)" description="Non-alloy structural steel, EN 10025-2, hot rolled, t &lt;= 16 mm [hot rolled, nominal thickness &lt;= 16 mm]" propertysource="EN 10025-2; strength: standard minimum (ReH min for t &lt;= 16 mm, Rm min); physical: handbook nominal">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2.1e+11"/>
+        <NUXY displayname="Poisson's ratio" value="0.3"/>
+        <GXY displayname="Shear modulus" value="8.07692308e+10"/>
+        <DENS displayname="Mass density" value="7850"/>
+        <SIGXT displayname="Tensile strength" value="360000000"/>
+        <SIGYLD displayname="Yield strength" value="235000000"/>
+        <KX displayname="Thermal conductivity" value="54"/>
+        <C displayname="Specific heat" value="450"/>
+        <ALPX displayname="Thermal expansion coefficient" value="1.2e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="S355JR (1.0045)" description="Non-alloy structural steel, EN 10025-2, hot rolled, t &lt;= 16 mm [hot rolled, nominal thickness &lt;= 16 mm]" propertysource="EN 10025-2; strength: standard minimum (ReH min for t &lt;= 16 mm, Rm min); physical: handbook nominal">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2.1e+11"/>
+        <NUXY displayname="Poisson's ratio" value="0.3"/>
+        <GXY displayname="Shear modulus" value="8.07692308e+10"/>
+        <DENS displayname="Mass density" value="7850"/>
+        <SIGXT displayname="Tensile strength" value="470000000"/>
+        <SIGYLD displayname="Yield strength" value="355000000"/>
+        <KX displayname="Thermal conductivity" value="54"/>
+        <C displayname="Specific heat" value="450"/>
+        <ALPX displayname="Thermal expansion coefficient" value="1.2e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="C45 (1.0503)" description="Non-alloy quality steel, EN 10083-2, quenched and tempered (+QT), d &lt;= 16 mm [quenched and tempered (+QT), diameter &lt;= 16 mm; strength falls with section size]" propertysource="EN 10083-2; strength: standard minimum for the stated size range; confirm for your section size; physical: handbook nominal">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2.1e+11"/>
+        <NUXY displayname="Poisson's ratio" value="0.3"/>
+        <GXY displayname="Shear modulus" value="8.07692308e+10"/>
+        <DENS displayname="Mass density" value="7850"/>
+        <SIGXT displayname="Tensile strength" value="700000000"/>
+        <SIGYLD displayname="Yield strength" value="490000000"/>
+        <KX displayname="Thermal conductivity" value="48"/>
+        <C displayname="Specific heat" value="460"/>
+        <ALPX displayname="Thermal expansion coefficient" value="1.15e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="42CrMo4 (1.7225)" description="Alloy Cr-Mo heat-treatable steel, EN 10083-3, quenched and tempered (+QT), 16 &lt; d &lt;= 40 mm [quenched and tempered (+QT), 16 mm &lt; diameter &lt;= 40 mm; strength falls with section size]" propertysource="EN 10083-3; strength: standard minimum for the stated size range; confirm for your section size; physical: handbook nominal">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2.1e+11"/>
+        <NUXY displayname="Poisson's ratio" value="0.3"/>
+        <GXY displayname="Shear modulus" value="8.07692308e+10"/>
+        <DENS displayname="Mass density" value="7850"/>
+        <SIGXT displayname="Tensile strength" value="1e+09"/>
+        <SIGYLD displayname="Yield strength" value="750000000"/>
+        <KX displayname="Thermal conductivity" value="42"/>
+        <C displayname="Specific heat" value="460"/>
+        <ALPX displayname="Thermal expansion coefficient" value="1.23e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="AISI 304 (1.4301)" description="Austenitic stainless steel, EN 10088-2, hot rolled plate, solution annealed [hot rolled plate, solution annealed]" propertysource="EN 10088-2; strength: standard minimum (Rp0.2 min, Rm min) for hot rolled plate; cold rolled strip is slightly higher; physical: handbook nominal (EN 10088-1 style values)">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2e+11"/>
+        <NUXY displayname="Poisson's ratio" value="0.3"/>
+        <GXY displayname="Shear modulus" value="7.69230769e+10"/>
+        <DENS displayname="Mass density" value="7900"/>
+        <SIGXT displayname="Tensile strength" value="520000000"/>
+        <SIGYLD displayname="Yield strength" value="210000000"/>
+        <KX displayname="Thermal conductivity" value="15"/>
+        <C displayname="Specific heat" value="500"/>
+        <ALPX displayname="Thermal expansion coefficient" value="1.6e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="AISI 316L (1.4404)" description="Austenitic Cr-Ni-Mo stainless steel, EN 10088-2, hot rolled plate, solution annealed [hot rolled plate, solution annealed]" propertysource="EN 10088-2; strength: standard minimum (Rp0.2 min, Rm min) for hot rolled plate; cold rolled strip is slightly higher; physical: handbook nominal (EN 10088-1 style values)">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2e+11"/>
+        <NUXY displayname="Poisson's ratio" value="0.3"/>
+        <GXY displayname="Shear modulus" value="7.69230769e+10"/>
+        <DENS displayname="Mass density" value="8000"/>
+        <SIGXT displayname="Tensile strength" value="520000000"/>
+        <SIGYLD displayname="Yield strength" value="220000000"/>
+        <KX displayname="Thermal conductivity" value="15"/>
+        <C displayname="Specific heat" value="500"/>
+        <ALPX displayname="Thermal expansion coefficient" value="1.6e-05"/>
+      </physicalproperties>
+    </material>
+  </classification>
+  <classification name="Aluminum Alloys">
+    <material name="EN AW-6061-T6" description="Al-Mg-Si wrought alloy (EN AW-6061 / AlMg1SiCu), temper T6, extruded t &lt;= 20 mm [T6, extruded profile/bar, thickness &lt;= 20 mm]" propertysource="EN 573-3 (designation), EN 755-2 (extruded mechanical properties); strength: standard minimum (Rp0.2 min, Rm min); physical: handbook nominal (EN 1999-1-1 style E and rho; k, cp typical for T6)">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="7e+10"/>
+        <NUXY displayname="Poisson's ratio" value="0.33"/>
+        <GXY displayname="Shear modulus" value="2.63157895e+10"/>
+        <DENS displayname="Mass density" value="2700"/>
+        <SIGXT displayname="Tensile strength" value="260000000"/>
+        <SIGYLD displayname="Yield strength" value="240000000"/>
+        <KX displayname="Thermal conductivity" value="167"/>
+        <C displayname="Specific heat" value="896"/>
+        <ALPX displayname="Thermal expansion coefficient" value="2.34e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="EN AW-7075-T6" description="Al-Zn-Mg-Cu high-strength wrought alloy (EN AW-7075 / AlZn5.5MgCu), temper T6, extruded t &lt;= 25 mm [T6, extruded profile/bar, thickness &lt;= 25 mm]" propertysource="EN 573-3 (designation), EN 755-2 (extruded mechanical properties); strength: standard minimum (Rp0.2 min, Rm min); physical: handbook nominal">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="7.2e+10"/>
+        <NUXY displayname="Poisson's ratio" value="0.33"/>
+        <GXY displayname="Shear modulus" value="2.70676692e+10"/>
+        <DENS displayname="Mass density" value="2810"/>
+        <SIGXT displayname="Tensile strength" value="540000000"/>
+        <SIGYLD displayname="Yield strength" value="485000000"/>
+        <KX displayname="Thermal conductivity" value="130"/>
+        <C displayname="Specific heat" value="960"/>
+        <ALPX displayname="Thermal expansion coefficient" value="2.34e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="EN AW-5083-H111" description="Al-Mg marine/weldable wrought alloy (EN AW-5083 / AlMg4.5Mn0.7), temper H111, sheet/plate [H111 (annealed, slightly strain hardened), sheet/plate]" propertysource="EN 573-3 (designation), EN 485-2 (sheet/plate mechanical properties); strength: standard minimum (Rp0.2 min, Rm min); physical: handbook nominal">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="7.1e+10"/>
+        <NUXY displayname="Poisson's ratio" value="0.33"/>
+        <GXY displayname="Shear modulus" value="2.66917293e+10"/>
+        <DENS displayname="Mass density" value="2660"/>
+        <SIGXT displayname="Tensile strength" value="275000000"/>
+        <SIGYLD displayname="Yield strength" value="125000000"/>
+        <KX displayname="Thermal conductivity" value="117"/>
+        <C displayname="Specific heat" value="900"/>
+        <ALPX displayname="Thermal expansion coefficient" value="2.38e-05"/>
+      </physicalproperties>
+    </material>
+  </classification>
+  <classification name="Plastics">
+    <material name="ABS (Generic Molded)" description="Generic injection-molding ABS, dry, 23 C; typical datasheet values (grade dependent) [injection molded, dry, 23 C, short-term loading]" propertysource="generic grade; test methods per ISO 527 / ISO 1183; strength: typical nominal (mid-range of commercial grades; NOT a guaranteed minimum). Ultimate = stress at yield.; physical: typical nominal, +/- 15 % between grades">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2.3e+09"/>
+        <NUXY displayname="Poisson's ratio" value="0.35"/>
+        <GXY displayname="Shear modulus" value="851851852"/>
+        <DENS displayname="Mass density" value="1050"/>
+        <SIGXT displayname="Tensile strength" value="45000000"/>
+        <SIGYLD displayname="Yield strength" value="45000000"/>
+        <KX displayname="Thermal conductivity" value="0.17"/>
+        <C displayname="Specific heat" value="1400"/>
+        <ALPX displayname="Thermal expansion coefficient" value="9e-05"/>
+      </physicalproperties>
+    </material>
+    <material name="POM-C (Acetal Copolymer)" description="Acetal copolymer, injection molding / machining stock, dry, 23 C; typical datasheet values [injection molded or extruded stock, dry, 23 C, short-term loading]" propertysource="generic grade; test methods per ISO 527 / ISO 1183; strength: typical nominal (stress at yield; NOT a guaranteed minimum). Ultimate = stress at yield.; physical: typical nominal, +/- 10 % between grades">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="2.8e+09"/>
+        <NUXY displayname="Poisson's ratio" value="0.35"/>
+        <GXY displayname="Shear modulus" value="1.03703704e+09"/>
+        <DENS displayname="Mass density" value="1410"/>
+        <SIGXT displayname="Tensile strength" value="62000000"/>
+        <SIGYLD displayname="Yield strength" value="62000000"/>
+        <KX displayname="Thermal conductivity" value="0.31"/>
+        <C displayname="Specific heat" value="1470"/>
+        <ALPX displayname="Thermal expansion coefficient" value="0.00011"/>
+      </physicalproperties>
+    </material>
+    <material name="PA66-GF30 (Dry-as-Molded)" description="Polyamide 66 with 30 % glass fiber, dry-as-molded, 23 C, flow-direction values (isotropic approximation) [injection molded, dry-as-molded, 23 C, flow direction; moisture lowers E and strength]" propertysource="generic grade; test methods per ISO 527 / ISO 1183; strength: typical nominal (strength at break; no distinct yield, so yield is set equal to tensile; NOT a guaranteed minimum); physical: typical nominal; fiber orientation makes real parts anisotropic">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="9e+09"/>
+        <NUXY displayname="Poisson's ratio" value="0.38"/>
+        <GXY displayname="Shear modulus" value="3.26086957e+09"/>
+        <DENS displayname="Mass density" value="1370"/>
+        <SIGXT displayname="Tensile strength" value="175000000"/>
+        <SIGYLD displayname="Yield strength" value="175000000"/>
+        <KX displayname="Thermal conductivity" value="0.3"/>
+        <C displayname="Specific heat" value="1500"/>
+        <ALPX displayname="Thermal expansion coefficient" value="3e-05"/>
+      </physicalproperties>
+    </material>
+  </classification>
+</mstns:materials>
