@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+# SolidWorks binaries are never part of this repository
+*.[sS][lL][dD]*
+!*.sldmat
+# Excel lock files
+~$*

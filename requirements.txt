@@ -1,0 +1,3 @@
+openpyxl>=3.1,<4
+pytest>=8,<10
+# optional: PyYAML>=6 for YAML design-table input
