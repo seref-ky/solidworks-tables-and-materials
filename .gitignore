@@ -10,3 +10,4 @@ dist/
 !*.sldmat
 # Excel lock files
 ~$*
+.hypothesis/
